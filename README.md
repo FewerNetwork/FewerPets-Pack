@@ -1,0 +1,1 @@
+FewerPets resource pack assets for Snowman and Elf companions.
